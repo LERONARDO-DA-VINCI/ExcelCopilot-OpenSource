@@ -1,0 +1,25 @@
+# Excel AI — Python dependencies
+# Install all with:  pip install -r requirements.txt
+
+# ── Core data stack ───────────────────────────────────────────────────────────
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.0        # Excel read/write + charts + formatting
+xlsxwriter>=3.1.0      # Faster Excel writer (optional but recommended)
+
+# ── HTTP client ───────────────────────────────────────────────────────────────
+requests>=2.31.0
+
+# ── Excel engine (optional — faster parsing, especially for large files) ──────
+# python-calamine>=0.1.0
+
+# ── Legacy .xls support (optional) ───────────────────────────────────────────
+# xlrd==1.2.0
+
+# ── GUI file picker (ships with Python on Windows/macOS; Linux: apt install python3-tk)
+# tkinter is part of the standard library — no pip install needed on most systems.
+
+# ── Notes ─────────────────────────────────────────────────────────────────────
+# matplotlib and seaborn are intentionally excluded.
+# Charts are generated with openpyxl (BarChart / PieChart) to avoid dependency
+# on a heavy GUI toolkit that conflicts with Excel add-in hosting.
